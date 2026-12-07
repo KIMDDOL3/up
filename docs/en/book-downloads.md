@@ -1,7 +1,7 @@
 ---
 title: Download Center | Life Level-up Guide
 description: Download the Chinese and English PDF and EPUB editions of the Life Level-up Guide and verify their published checksums.
-updated: 2026-10-02
+updated: 2026-11-23
 ---
 
 # Download the Life Level-up Guide
@@ -11,38 +11,38 @@ Download the book for offline reading or printing. PDF keeps a fixed print layou
 <div class="download-grid" aria-label="Published edition downloads">
   <section class="download-card">
     <h2>English PDF</h2>
-    <p>494 pages · about 4.03 MiB · PDF 1.7</p>
+    <p>573 pages · about 4.23 MiB · PDF 1.7</p>
     <a class="download-action" href="../downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>703321cffb210c37c08a0c774d7ca324cf22578b5e9a2586bb9250fb6b2e5ec6</code>
+      <code>4fc4916475495e5481d9568ab3bbf30cc65798920ce63b3bbbfa7071dada62db</code>
     </details>
   </section>
   <section class="download-card">
     <h2>中文 PDF</h2>
-    <p>434 页 · 约 4.87 MiB · PDF 1.7</p>
+    <p>455 页 · 约 5.00 MiB · PDF 1.7</p>
     <a class="download-action" href="../downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>72c257df37cf505686c1e62a3f290ceb1cab8f091a5082c77fdf72ad8a58cd91</code>
+      <code>62dfc6ed3b834fdbc53343c36b1347d488abc065e09af6f78cdda6a12fd5dc87</code>
     </details>
   </section>
   <section class="download-card">
     <h2>English EPUB</h2>
-    <p>81 chapters · about 2.62 MiB · EPUB 3.3</p>
+    <p>88 chapters · about 2.64 MiB · EPUB 3.3</p>
     <a class="download-action" href="../downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>cc45acd5dde3eb897c0450df92dd03ab7a6ff494ef2b0b8e4b6bc08cf6ab2e55</code>
+      <code>ecbe61cc38cecbb77dbe4647197b5b324f3f35bdb6f28031d32edb0fded14926</code>
     </details>
   </section>
   <section class="download-card">
     <h2>中文 EPUB</h2>
-    <p>81 个章节 · 约 2.65 MiB · EPUB 3.3</p>
+    <p>88 个章节 · 约 2.68 MiB · EPUB 3.3</p>
     <a class="download-action" href="../downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>120b51b3056b20f77dbfc9a46c20b1f17aea806bef9cb6e9efe4cef4d4292d33</code>
+      <code>cd8f6c69e0f6e7a82d5957e160f91b0f5d62c2bb213d7f839c2988583fc4ee16</code>
     </details>
   </section>
 </div>

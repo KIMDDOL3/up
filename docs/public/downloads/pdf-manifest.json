@@ -11,14 +11,14 @@
     "zh-CN": {
       "file": "life-level-up-guide-zh.pdf",
       "language": "zh-CN",
-      "pages": 434,
-      "chapters": 81,
-      "bytes": 5109078,
-      "sha256": "72c257df37cf505686c1e62a3f290ceb1cab8f091a5082c77fdf72ad8a58cd91",
-      "sourceEpubSha256": "120b51b3056b20f77dbfc9a46c20b1f17aea806bef9cb6e9efe4cef4d4292d33",
-      "semanticSha256": "a38f7e8ceb9ae32f58b1dc2af697221ad8120c4893c41dca365da7b986ff8a8a",
-      "outlineEntries": 973,
-      "linkAnnotations": 976,
+      "pages": 455,
+      "chapters": 88,
+      "bytes": 5241680,
+      "sha256": "62dfc6ed3b834fdbc53343c36b1347d488abc065e09af6f78cdda6a12fd5dc87",
+      "sourceEpubSha256": "cd8f6c69e0f6e7a82d5957e160f91b0f5d62c2bb213d7f839c2988583fc4ee16",
+      "semanticSha256": "1d4416d301d857363500a21c4b5ac2cb24dce1b570e05c45a1abc43b7b701dae",
+      "outlineEntries": 1023,
+      "linkAnnotations": 1171,
       "images": 21,
       "fonts": [
         {
@@ -46,50 +46,35 @@
     "en-US": {
       "file": "life-level-up-guide-en.pdf",
       "language": "en-US",
-      "pages": 494,
-      "chapters": 81,
-      "bytes": 4230440,
-      "sha256": "703321cffb210c37c08a0c774d7ca324cf22578b5e9a2586bb9250fb6b2e5ec6",
-      "sourceEpubSha256": "cc45acd5dde3eb897c0450df92dd03ab7a6ff494ef2b0b8e4b6bc08cf6ab2e55",
-      "semanticSha256": "84658563314618b89c35e903dcccdce4adde69c9ab8f90c3443dfe2a97b96258",
-      "outlineEntries": 973,
-      "linkAnnotations": 1015,
+      "pages": 573,
+      "chapters": 88,
+      "bytes": 4435271,
+      "sha256": "4fc4916475495e5481d9568ab3bbf30cc65798920ce63b3bbbfa7071dada62db",
+      "sourceEpubSha256": "ecbe61cc38cecbb77dbe4647197b5b324f3f35bdb6f28031d32edb0fded14926",
+      "semanticSha256": "11818e286741816a6b314bea417fc9839bb74cf663672098e5343d7836d1e297",
+      "outlineEntries": 1023,
+      "linkAnnotations": 1280,
       "images": 21,
       "fonts": [
-        {
-          "name": "Courier",
-          "subtype": "Type1",
-          "embedded": false
-        },
         {
           "name": "Helvetica",
           "subtype": "Type1",
           "embedded": false
         },
         {
-          "name": "Symbol",
-          "subtype": "Type1",
-          "embedded": false
+          "name": "NotoSans-Regular",
+          "subtype": "TrueType",
+          "embedded": true
         },
         {
-          "name": "Times-Bold",
-          "subtype": "Type1",
-          "embedded": false
+          "name": "NotoSerifSC-Bold",
+          "subtype": "TrueType",
+          "embedded": true
         },
         {
-          "name": "Times-Italic",
-          "subtype": "Type1",
-          "embedded": false
-        },
-        {
-          "name": "Times-Roman",
-          "subtype": "Type1",
-          "embedded": false
-        },
-        {
-          "name": "ZapfDingbats",
-          "subtype": "Type1",
-          "embedded": false
+          "name": "NotoSerifSC-Regular",
+          "subtype": "TrueType",
+          "embedded": true
         }
       ]
     }
