@@ -39,6 +39,41 @@ All notable project-level changes are documented here. Content pages retain thei
 
 ## Unreleased
 
+### 2026-12-14 Reader guide tool path
+
+#### Changed
+
+- Linked the bilingual reader guide directly to the worked toolkit example, so first-time readers can learn the tool flow without returning to the homepage.
+
+### 2026-12-13 Reader tool onboarding
+
+#### Changed
+
+- Replaced the duplicate story link in the bilingual homepage quick start with a worked toolkit example, so readers can choose a story, a practical walkthrough, or a problem-based route.
+
+### 2026-12-13 Homepage promise polish
+
+#### Changed
+
+- Rewrote the Chinese and English homepage opening around the story's recovery-to-action path and made the book's health and practice boundaries easier to find.
+
+### 2026-12-13 Reader opening polish
+
+#### Changed
+
+- Refined the Chinese and English prologues to offer a clearer first reading path, hand off full navigation to the reader guide and reading map, and keep the opening focused on one next step.
+- Aligned the bilingual reader-fit page with the distinct roles of the reader guide and book roadmap, so its promised reading paths lead to the right page.
+- Rebuilt both EPUB editions and refreshed the publication downloads after the manuscript update.
+
+### 2026-12-13 CI and repository profile
+
+#### Changed
+
+- Merged GitHub Pages deployment into the main CI workflow. Deployment now uses the validated Pages artifact and waits for content checks and browser smoke tests, with Pages and OIDC permissions scoped to the deploy job.
+- Scoped workflow cancellation by branch and pull request so a newer main run cancels an older pending publish and separate pull requests remain independent.
+- Updated the repository description and homepage to match the bilingual guide and its GitHub Pages reading site.
+- Added a current project status snapshot with repository, publication, and CI findings while preserving older audit dates and unresolved content-review items.
+
 ### 2026-09-07 link-audit hardening
 
 #### Changed

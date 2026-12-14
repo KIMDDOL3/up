@@ -1,7 +1,7 @@
 ---
 title: 下载中心｜人生进阶指南
 description: 下载《人生进阶指南》的中文与英文 PDF、EPUB 版本，并核对公开文件的校验值。
-updated: 2026-11-23
+updated: 2026-12-14
 ---
 
 # 下载《人生进阶指南》
@@ -15,7 +15,7 @@ updated: 2026-11-23
     <a class="download-action" href="./downloads/life-level-up-guide-zh.pdf" download>下载中文 PDF</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>62dfc6ed3b834fdbc53343c36b1347d488abc065e09af6f78cdda6a12fd5dc87</code>
+      <code>20d2fa6af4a188178cba539dc194c7b323a002abf6de1848be089f07b7ac17c2</code>
     </details>
   </section>
   <section class="download-card">
@@ -24,7 +24,7 @@ updated: 2026-11-23
     <a class="download-action" href="./downloads/life-level-up-guide-en.pdf" download>Download English PDF</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>4fc4916475495e5481d9568ab3bbf30cc65798920ce63b3bbbfa7071dada62db</code>
+      <code>e092e5ae33e6474155471838c799683fd6367e90038268eae33d2902671a4f1a</code>
     </details>
   </section>
   <section class="download-card">
@@ -33,7 +33,7 @@ updated: 2026-11-23
     <a class="download-action" href="./downloads/life-level-up-guide-zh.epub" download>下载中文 EPUB</a>
     <details>
       <summary>查看 SHA-256</summary>
-      <code>cd8f6c69e0f6e7a82d5957e160f91b0f5d62c2bb213d7f839c2988583fc4ee16</code>
+      <code>4db416baa52e18dc39838a7b93b0195666d3c4dfb289ff75fedc187ad7a52237</code>
     </details>
   </section>
   <section class="download-card">
@@ -42,7 +42,7 @@ updated: 2026-11-23
     <a class="download-action" href="./downloads/life-level-up-guide-en.epub" download>Download English EPUB</a>
     <details>
       <summary>View SHA-256</summary>
-      <code>ecbe61cc38cecbb77dbe4647197b5b324f3f35bdb6f28031d32edb0fded14926</code>
+      <code>f78a73766c5156a0b2d42bc37f6092bb78bb78b4108fff9f1a351fa3f7ebf4fb</code>
     </details>
   </section>
 </div>
