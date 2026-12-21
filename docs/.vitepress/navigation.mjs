@@ -15,7 +15,7 @@ export const zhNavigation = [
     items: [
       page("人生进阶指南", "/", "README.md"),
       page("版权、版本与引用", "/threads/part-0/copyright"),
-      page("序章：先不要急着改变人生", "/threads/part-0/prologue"),
+      page("序章：深秋的一顿饭", "/threads/part-0/prologue"),
       page("如何读这本书", "/threads/part-0/reader-guide"),
       page("这本书适合谁，不适合谁", "/threads/part-0/for-whom"),
       page("本书路线图", "/threads/part-0/roadmap"),
@@ -37,7 +37,7 @@ export const zhNavigation = [
     items: [
       page("第一部导语：把自己放回生活", "/threads/part-2/return-to-life"),
       page("我的故事", "/threads/part-2/my-story"),
-      page("我还在这里：从抑郁焦虑的黑暗中走出来", "/threads/part-2/depression-anxiety-recovery"),
+      page("我还在这里：抑郁、焦虑与求助", "/threads/part-2/depression-anxiety-recovery"),
       page("恢复篇：先把自己接住", "/threads/part-2/recovery"),
       page("叙事与证据篇：不把经历写成命运", "/threads/part-2/narrative-and-evidence"),
       page("回声篇：不要把逃避写成浪漫", "/threads/part-2/x-misc"),
@@ -45,7 +45,7 @@ export const zhNavigation = [
       page("沟通篇：让彼此被听见", "/threads/part-2/communication"),
       page("关系篇：在关系中成为成年人", "/threads/part-2/relationships"),
       page("珍惜篇：从爱与牵挂中获得力量", "/threads/part-2/care-and-carry-on"),
-      page("创业篇：从野心到使命", "/threads/part-2/entrepreneurship"),
+      page("创业篇：野心的边界", "/threads/part-2/entrepreneurship"),
     ],
   },
   {
@@ -112,7 +112,7 @@ export const zhNavigation = [
     text: "后记",
     publication: "body",
     items: [
-      page("人生最大的进阶，是找到真正的自己", "/threads/part-6/afterword"),
+      page("来吃饭", "/threads/part-6/afterword"),
     ],
   },
   {
@@ -215,7 +215,7 @@ export const enNavigation = [
     items: [
       page("Still Here", "/en/", "en/README.md"),
       page("Copyright, Edition, and Citation", "/en/threads/part-0/copyright"),
-      page("Prologue: Do Not Rush to Change Your Life", "/en/threads/part-0/prologue"),
+      page("Prologue: A Meal in Late Autumn", "/en/threads/part-0/prologue"),
       page("How to Read This Book", "/en/threads/part-0/reader-guide"),
       page("Who This Book Is For — and Not For", "/en/threads/part-0/for-whom"),
       page("Book Roadmap", "/en/threads/part-0/roadmap"),
@@ -237,7 +237,7 @@ export const enNavigation = [
     items: [
       page("Part I Introduction: Return to Life", "/en/threads/part-2/return-to-life"),
       page("My Story", "/en/threads/part-2/my-story"),
-      page("I Am Still Here: Coming Through Depression, Anxiety, and the Dark", "/en/threads/part-2/depression-anxiety-recovery"),
+      page("I Am Still Here: Depression, Anxiety, and Asking for Help", "/en/threads/part-2/depression-anxiety-recovery"),
       page("Recovery: Catch Yourself Before You Push Forward", "/en/threads/part-2/recovery"),
       page("Narrative and Evidence: Do Not Turn Experience into Fate", "/en/threads/part-2/narrative-and-evidence"),
       page("Echoes: Do Not Romanticise Avoidance", "/en/threads/part-2/x-misc"),
@@ -245,7 +245,7 @@ export const enNavigation = [
       page("Communication: Let Each Other Be Heard", "/en/threads/part-2/communication"),
       page("Relationships: Becoming an Adult in Connection", "/en/threads/part-2/relationships"),
       page("Care: Finding Strength in the People We Love", "/en/threads/part-2/care-and-carry-on"),
-      page("Entrepreneurship: From Ambition to Purpose", "/en/threads/part-2/entrepreneurship"),
+      page("Entrepreneurship: The Limits of Ambition", "/en/threads/part-2/entrepreneurship"),
     ],
   },
   {
@@ -312,7 +312,7 @@ export const enNavigation = [
     text: "Afterword",
     publication: "body",
     items: [
-      page("The Greatest Progress Is Finding Your True Self", "/en/threads/part-6/afterword"),
+      page("Come Eat", "/en/threads/part-6/afterword"),
     ],
   },
   {
